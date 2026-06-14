@@ -323977,12 +323977,6 @@
     "form_id": "sudowoodo",
     "game_id": "crystal",
     "method": "static-encounter",
-    "location": "johto-route-36"
-  },
-  {
-    "form_id": "sudowoodo",
-    "game_id": "crystal",
-    "method": "static-encounter",
     "method_details": "squirt-bottle",
     "location": "johto-route-36"
   },
@@ -323992,12 +323986,6 @@
     "method": "evolution",
     "method_details": "level-up",
     "known_move": "mimic"
-  },
-  {
-    "form_id": "sudowoodo",
-    "game_id": "gold",
-    "method": "static-encounter",
-    "location": "johto-route-36"
   },
   {
     "form_id": "sudowoodo",
@@ -324343,12 +324331,6 @@
     "method": "evolution",
     "method_details": "level-up",
     "known_move": "mimic"
-  },
-  {
-    "form_id": "sudowoodo",
-    "game_id": "silver",
-    "method": "static-encounter",
-    "location": "johto-route-36"
   },
   {
     "form_id": "sudowoodo",
@@ -324752,13 +324734,6 @@
     "form_id": "sudowoodo-female",
     "game_id": "crystal",
     "method": "static-encounter",
-    "location": "johto-route-36",
-    "gender": "female"
-  },
-  {
-    "form_id": "sudowoodo-female",
-    "game_id": "crystal",
-    "method": "static-encounter",
     "method_details": "squirt-bottle",
     "location": "johto-route-36",
     "gender": "female"
@@ -324769,13 +324744,6 @@
     "method": "evolution",
     "method_details": "level-up",
     "known_move": "mimic",
-    "gender": "female"
-  },
-  {
-    "form_id": "sudowoodo-female",
-    "game_id": "gold",
-    "method": "static-encounter",
-    "location": "johto-route-36",
     "gender": "female"
   },
   {
@@ -325172,13 +325140,6 @@
     "method": "evolution",
     "method_details": "level-up",
     "known_move": "mimic",
-    "gender": "female"
-  },
-  {
-    "form_id": "sudowoodo-female",
-    "game_id": "silver",
-    "method": "static-encounter",
-    "location": "johto-route-36",
     "gender": "female"
   },
   {
@@ -346694,12 +346655,6 @@
     "game_id": "brilliant-diamond",
     "method": "wild-encounter",
     "location": "whiteout-cave"
-  },
-  {
-    "form_id": "tyrogue",
-    "game_id": "crystal",
-    "method": "gift",
-    "location": "mt-mortar"
   },
   {
     "form_id": "tyrogue",
@@ -370908,12 +370863,6 @@
     "form_id": "wynaut",
     "game_id": "alpha-sapphire",
     "method": "gift",
-    "location": "lavaridge-town"
-  },
-  {
-    "form_id": "wynaut",
-    "game_id": "alpha-sapphire",
-    "method": "gift",
     "method_details": "gift-egg",
     "location": "lavaridge-town"
   },
@@ -370923,12 +370872,6 @@
     "method": "breeding",
     "location": "solaceon-town",
     "from_form": "wobbuffet"
-  },
-  {
-    "form_id": "wynaut",
-    "game_id": "omega-ruby",
-    "method": "gift",
-    "location": "lavaridge-town"
   },
   {
     "form_id": "wynaut",
