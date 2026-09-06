@@ -11544,6 +11544,18 @@
     "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10140.png"
   },
   {
+    "id": "minior-blue-meteor",
+    "species_id": "minior",
+    "national_dex": 774,
+    "form_name": "blue-meteor",
+    "is_default": false,
+    "generation_introduced": 7,
+    "categories": [
+      "cosmetic"
+    ],
+    "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10133.png"
+  },
+  {
     "id": "minior-green",
     "species_id": "minior",
     "national_dex": 774,
@@ -11554,6 +11566,18 @@
       "cosmetic"
     ],
     "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10139.png"
+  },
+  {
+    "id": "minior-green-meteor",
+    "species_id": "minior",
+    "national_dex": 774,
+    "form_name": "green-meteor",
+    "is_default": false,
+    "generation_introduced": 7,
+    "categories": [
+      "cosmetic"
+    ],
+    "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10132.png"
   },
   {
     "id": "minior-indigo",
@@ -11568,6 +11592,18 @@
     "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10141.png"
   },
   {
+    "id": "minior-indigo-meteor",
+    "species_id": "minior",
+    "national_dex": 774,
+    "form_name": "indigo-meteor",
+    "is_default": false,
+    "generation_introduced": 7,
+    "categories": [
+      "cosmetic"
+    ],
+    "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10134.png"
+  },
+  {
     "id": "minior-orange",
     "species_id": "minior",
     "national_dex": 774,
@@ -11578,6 +11614,18 @@
       "cosmetic"
     ],
     "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10137.png"
+  },
+  {
+    "id": "minior-orange-meteor",
+    "species_id": "minior",
+    "national_dex": 774,
+    "form_name": "orange-meteor",
+    "is_default": false,
+    "generation_introduced": 7,
+    "categories": [
+      "cosmetic"
+    ],
+    "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10130.png"
   },
   {
     "id": "minior-red",
@@ -11604,6 +11652,18 @@
     "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10142.png"
   },
   {
+    "id": "minior-violet-meteor",
+    "species_id": "minior",
+    "national_dex": 774,
+    "form_name": "violet-meteor",
+    "is_default": false,
+    "generation_introduced": 7,
+    "categories": [
+      "cosmetic"
+    ],
+    "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10135.png"
+  },
+  {
     "id": "minior-yellow",
     "species_id": "minior",
     "national_dex": 774,
@@ -11614,6 +11674,18 @@
       "cosmetic"
     ],
     "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10138.png"
+  },
+  {
+    "id": "minior-yellow-meteor",
+    "species_id": "minior",
+    "national_dex": 774,
+    "form_name": "yellow-meteor",
+    "is_default": false,
+    "generation_introduced": 7,
+    "categories": [
+      "cosmetic"
+    ],
+    "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10131.png"
   },
   {
     "id": "komala",
